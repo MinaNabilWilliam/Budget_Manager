@@ -1,0 +1,5 @@
+<ng-container *ngIf="auth.isLoggedIn; else loginView">
+  <header class="app-auth-bar"><span>Signed in as <strong>{{ auth.username }}</strong></span><button type="button" (click)="logout()">Logout</button></header>
+  <router-outlet></router-outlet>
+</ng-container>
+<ng-template #loginView><app-auth></app-auth></ng-template>
